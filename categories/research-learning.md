@@ -31,6 +31,7 @@
 - [linexjlin/GPTs](../catalog/linexjlin/GPTs.md)
 - [papers-we-love/papers-we-love](../catalog/papers-we-love/papers-we-love.md)
 - [santiontanon/netherearth-disassembly](../catalog/santiontanon/netherearth-disassembly.md)
+- [snap-stanford/memorilla](../catalog/snap-stanford/memorilla.md)
 - [tensorflow/models](../catalog/tensorflow/models.md)
 - [themanojdesai/genai-llm-ml-case-studies](../catalog/themanojdesai/genai-llm-ml-case-studies.md)
 - [thunlp/TAADpapers](../catalog/thunlp/TAADpapers.md)

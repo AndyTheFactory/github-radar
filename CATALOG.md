@@ -1,6 +1,6 @@
 # Catalog
 
-**120 repositories archived.**
+**121 repositories archived.**
 
 Search the repository using GitHub Code Search or browse entries below.
 
@@ -103,6 +103,7 @@ Search the repository using GitHub Code Search or browse entries below.
 - [serhiileniv/claude-router](catalog/serhiileniv/claude-router.md)
 - [Shubhamsaboo/awesome-llm-apps](catalog/Shubhamsaboo/awesome-llm-apps.md)
 - [slingdata-io/sling-cli](catalog/slingdata-io/sling-cli.md)
+- [snap-stanford/memorilla](catalog/snap-stanford/memorilla.md)
 - [SparkJiao/KK-s-Paperlist](catalog/SparkJiao/KK-s-Paperlist.md)
 - [spytheeuclidean-a11y/knoxmap](catalog/spytheeuclidean-a11y/knoxmap.md)
 - [stascorp/rdpwrap](catalog/stascorp/rdpwrap.md)

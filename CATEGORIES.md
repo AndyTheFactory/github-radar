@@ -2,7 +2,7 @@
 
 Generated from Copilot-enriched catalog entries.
 
-- [Ai Ml](categories/ai-ml.md) (79)
+- [Ai Ml](categories/ai-ml.md) (80)
 - [Applications](categories/applications.md) (17)
 - [Creative](categories/creative.md) (1)
 - [Data Engineering](categories/data-engineering.md) (15)
@@ -12,7 +12,7 @@ Generated from Copilot-enriched catalog entries.
 - [Infrastructure](categories/infrastructure.md) (11)
 - [Miscellanea](categories/miscellanea.md) (4)
 - [Productivity](categories/productivity.md) (27)
-- [Research Learning](categories/research-learning.md) (36)
+- [Research Learning](categories/research-learning.md) (37)
 - [Scientific Computing](categories/scientific-computing.md) (4)
 - [Security](categories/security.md) (13)
 - [Vision Media](categories/vision-media.md) (11)

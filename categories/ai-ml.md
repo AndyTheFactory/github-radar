@@ -70,6 +70,7 @@
 - [pren1/A_Pipeline_Of_Pretraining_Bert_On_Google_TPU](../catalog/pren1/A_Pipeline_Of_Pretraining_Bert_On_Google_TPU.md)
 - [pydantic/pydantic-ai](../catalog/pydantic/pydantic-ai.md)
 - [serhiileniv/claude-router](../catalog/serhiileniv/claude-router.md)
+- [snap-stanford/memorilla](../catalog/snap-stanford/memorilla.md)
 - [tensorflow/models](../catalog/tensorflow/models.md)
 - [themanojdesai/genai-llm-ml-case-studies](../catalog/themanojdesai/genai-llm-ml-case-studies.md)
 - [thunlp/TAADpapers](../catalog/thunlp/TAADpapers.md)

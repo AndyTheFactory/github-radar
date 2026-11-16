@@ -2,9 +2,9 @@
 
 # AI & Machine Learning
 
-53 repositories, grouped by what kind of thing they are.
+54 repositories, grouped by what kind of thing they are.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (25) · [Apps & command-line tools](#apps--command-line-tools) (9) · [Curated lists & collections](#curated-lists--collections) (10) · [Guides & tutorials](#guides--tutorials) (3) · [Research code](#research-code) (6)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (25) · [Apps & command-line tools](#apps--command-line-tools) (9) · [Curated lists & collections](#curated-lists--collections) (10) · [Guides & tutorials](#guides--tutorials) (3) · [Research code](#research-code) (7)
 
 ## Libraries & frameworks
 
@@ -169,7 +169,7 @@
 
 ## Research code
 
-<sub>6 repositories · paper implementations and experiments</sub>
+<sub>7 repositories · paper implementations and experiments</sub>
 
 - **[cs230](https://github.com/cimeister/cs230)** <sub>cimeister</sub><br>
   Experimental Python deep-learning code for generating wine-review descriptions using a Keras LSTM conditioned on wine variety and rating.<br>
@@ -183,6 +183,9 @@
 - **[harness2](https://github.com/google-research/harness2)** <sub>google-research</sub><br>
   Harness² is a research framework for recursive agent harnessing that refines the prompts, tools, memory, and orchestration around fixed-weight…<br>
   <sub>`agent-orchestration` `benchmarking` `model-evaluation` · [catalog entry](../../catalog/google-research/harness2.md)</sub>
+- **[memorilla](https://github.com/snap-stanford/memorilla)** <sub>snap-stanford</sub><br>
+  Code for training and evaluating Memorilla, a memory system that compresses a document collection into a fixed number of query-dependent memory…<br>
+  <sub>`model-training` `model-evaluation` `knowledge-management` · [catalog entry](../../catalog/snap-stanford/memorilla.md)</sub>
 - **[rrsi](https://github.com/google-research/rrsi)** <sub>google-research</sub><br>
   Research code for RRSI, a method that iteratively self-improves LLM agent harnesses (prompts, control flow, tools, memory) using regularized…<br>
   <sub>`agent-orchestration` `benchmarking` `model-evaluation` · [catalog entry](../../catalog/google-research/rrsi.md)</sub>

@@ -2,7 +2,7 @@
 
 # A–Z directory
 
-All 120 repositories, sorted by repository name.
+All 121 repositories, sorted by repository name.
 
 **[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)**
 
@@ -105,6 +105,7 @@ All 120 repositories, sorted by repository name.
 - **[maestro](https://github.com/nachogl1/maestro)** <sub>nachogl1</sub> — Maestro is a cross-platform desktop application for running 1-12 AI coding CLI sessions (such as Claude Code, Gemini CLI, or OpenAI Codex) in…
 - **[markitdown](https://github.com/microsoft/markitdown)** <sub>microsoft</sub> — MarkItDown is a Python utility that converts files such as PDF, Office documents, HTML, images, audio, ZIP archives, and YouTube URLs into…
 - **[MemEval](https://github.com/ProsusAI/MemEval)** <sub>ProsusAI</sub> — MemEval is a benchmark suite for fairly evaluating agent and LLM memory systems under a standardized setup (same LLM, embeddings, and scoring).
+- **[memorilla](https://github.com/snap-stanford/memorilla)** <sub>snap-stanford</sub> — Code for training and evaluating Memorilla, a memory system that compresses a document collection into a fixed number of query-dependent memory…
 - **[mempalace](https://github.com/MemPalace/mempalace)** <sub>MemPalace</sub> — MemPalace is a local-first AI memory system that stores conversation history as verbatim text and retrieves it via semantic search.
 - **[models](https://github.com/tensorflow/models)** <sub>tensorflow</sub> — TensorFlow Model Garden is a collection of model implementations and modeling solutions for TensorFlow, organized into official, research,…
 - **[MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2)** <sub>FujiwaraChoki</sub> — A Python application that automates online money-making workflows, including a Twitter bot, YouTube Shorts automation with CRON scheduling,…
