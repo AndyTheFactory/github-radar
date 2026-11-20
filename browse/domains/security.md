@@ -2,13 +2,13 @@
 
 # Security & Privacy
 
-8 repositories, grouped by what kind of thing they are.
+9 repositories, grouped by what kind of thing they are.
 
-**Jump to** [Apps & command-line tools](#apps--command-line-tools) (6) · [Curated lists & collections](#curated-lists--collections) (1) · [Guides & tutorials](#guides--tutorials) (1)
+**Jump to** [Apps & command-line tools](#apps--command-line-tools) (7) · [Curated lists & collections](#curated-lists--collections) (1) · [Guides & tutorials](#guides--tutorials) (1)
 
 ## Apps & command-line tools
 
-<sub>6 repositories · things you run</sub>
+<sub>7 repositories · things you run</sub>
 
 - **[foff-milter](https://github.com/mwstowe/foff-milter)** <sub>mwstowe</sub><br>
   FOFF Milter is a Sendmail milter written in Rust for email spam and fraud detection.<br>
@@ -16,6 +16,9 @@
 - **[ghidra](https://github.com/NationalSecurityAgency/ghidra)** <sub>NationalSecurityAgency</sub><br>
   Ghidra is a software reverse engineering framework from the NSA Research Directorate for analyzing compiled code on Windows, macOS, and Linux.<br>
   <sub>`static-analysis` `automation` · [catalog entry](../../catalog/NationalSecurityAgency/ghidra.md)</sub>
+- **[openshell](https://github.com/ai-openshell/openshell)** <sub>ai-openshell</sub><br>
+  OpenShell is a runtime for autonomous AI agents that runs each agent in an isolated sandbox.<br>
+  <sub>`authorization` `containerization` `virtualization` · [catalog entry](../../catalog/ai-openshell/openshell.md)</sub>
 - **[OpenShell](https://github.com/NVIDIA/OpenShell)** <sub>NVIDIA</sub><br>
   OpenShell is a runtime that runs autonomous AI agents in isolated sandboxes, enforcing policies on file access, system calls, and network…<br>
   <sub>`authorization` `virtualization` `containerization` · [catalog entry](../../catalog/NVIDIA/OpenShell.md)</sub>

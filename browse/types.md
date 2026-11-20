@@ -2,9 +2,9 @@
 
 # Browse by kind
 
-All 121 repositories, grouped by repository type.
+All 122 repositories, grouped by repository type.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (46) · [Apps & command-line tools](#apps--command-line-tools) (38) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (46) · [Apps & command-line tools](#apps--command-line-tools) (39) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
 
 ## Libraries & frameworks
 
@@ -151,7 +151,7 @@ All 121 repositories, grouped by repository type.
 
 ## Apps & command-line tools
 
-<sub>38 repositories · things you run</sub>
+<sub>39 repositories · things you run</sub>
 
 - **[autoresearch](https://github.com/karpathy/autoresearch)** <sub>karpathy</sub><br>
   An autonomous research setup where an AI agent edits a single-GPU LLM training script, runs five-minute training experiments, and keeps or…<br>
@@ -216,6 +216,9 @@ All 121 repositories, grouped by repository type.
 - **[openserp](https://github.com/karust/openserp)** <sub>karust</sub><br>
   OpenSERP is a self-hosted Go application that provides a CLI and HTTP API for searching Google, Bing, Yandex, Baidu, DuckDuckGo and Ecosia…<br>
   <sub>`api-integration` `web-scraping` `search-retrieval` · [catalog entry](../catalog/karust/openserp.md)</sub>
+- **[openshell](https://github.com/ai-openshell/openshell)** <sub>ai-openshell</sub><br>
+  OpenShell is a runtime for autonomous AI agents that runs each agent in an isolated sandbox.<br>
+  <sub>`authorization` `containerization` `virtualization` · [catalog entry](../catalog/ai-openshell/openshell.md)</sub>
 - **[OpenShell](https://github.com/NVIDIA/OpenShell)** <sub>NVIDIA</sub><br>
   OpenShell is a runtime that runs autonomous AI agents in isolated sandboxes, enforcing policies on file access, system calls, and network…<br>
   <sub>`authorization` `virtualization` `containerization` · [catalog entry](../catalog/NVIDIA/OpenShell.md)</sub>

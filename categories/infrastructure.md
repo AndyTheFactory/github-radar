@@ -2,6 +2,7 @@
 
 - [NVIDIA/OpenShell](../catalog/NVIDIA/OpenShell.md)
 - [ahrdadan/playwright-lightpanda](../catalog/ahrdadan/playwright-lightpanda.md)
+- [ai-openshell/openshell](../catalog/ai-openshell/openshell.md)
 - [astral-sh/uv](../catalog/astral-sh/uv.md)
 - [cheaper-inference/OmniRoute](../catalog/cheaper-inference/OmniRoute.md)
 - [lightpanda-io/browser](../catalog/lightpanda-io/browser.md)

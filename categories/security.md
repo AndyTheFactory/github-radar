@@ -6,6 +6,7 @@
 - [NVIDIA/OpenShell](../catalog/NVIDIA/OpenShell.md)
 - [NVIDIA/SkillSpector](../catalog/NVIDIA/SkillSpector.md)
 - [NationalSecurityAgency/ghidra](../catalog/NationalSecurityAgency/ghidra.md)
+- [ai-openshell/openshell](../catalog/ai-openshell/openshell.md)
 - [brandynfisher/ToolReplay](../catalog/brandynfisher/ToolReplay.md)
 - [cloudflare/security-audit-skill](../catalog/cloudflare/security-audit-skill.md)
 - [jackwener/OpenCLI](../catalog/jackwener/OpenCLI.md)

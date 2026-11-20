@@ -2,7 +2,7 @@
 
 # A–Z directory
 
-All 121 repositories, sorted by repository name.
+All 122 repositories, sorted by repository name.
 
 **[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)**
 
@@ -125,6 +125,7 @@ All 121 repositories, sorted by repository name.
 - **[openapi-diff](https://github.com/OpenAPITools/openapi-diff)** <sub>OpenAPITools</sub> — Utility for comparing two OpenAPI specifications (3.x) and rendering the differences as HTML, Markdown, AsciiDoc, text, or JSON.
 - **[OpenCLI](https://github.com/jackwener/OpenCLI)** <sub>jackwener</sub> — OpenCLI converts websites into command-line interfaces and lets AI agents operate a user's logged-in Chrome browser via navigate, click, fill,…
 - **[openserp](https://github.com/karust/openserp)** <sub>karust</sub> — OpenSERP is a self-hosted Go application that provides a CLI and HTTP API for searching Google, Bing, Yandex, Baidu, DuckDuckGo and Ecosia…
+- **[openshell](https://github.com/ai-openshell/openshell)** <sub>ai-openshell</sub> — OpenShell is a runtime for autonomous AI agents that runs each agent in an isolated sandbox.
 - **[OpenShell](https://github.com/NVIDIA/OpenShell)** <sub>NVIDIA</sub> — OpenShell is a runtime that runs autonomous AI agents in isolated sandboxes, enforcing policies on file access, system calls, and network…
 - **[OpenViking](https://github.com/volcengine/OpenViking)** <sub>volcengine</sub> — OpenViking is an open-source context database for AI agents that organizes knowledge, memory, and skills as a virtual filesystem under viking://…
 

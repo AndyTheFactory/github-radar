@@ -1,12 +1,13 @@
 # Catalog
 
-**121 repositories archived.**
+**122 repositories archived.**
 
 Search the repository using GitHub Code Search or browse entries below.
 
 - [AdArya125/Primer-to-Machine-Learning](catalog/AdArya125/Primer-to-Machine-Learning.md)
 - [ageron/handson-ml3](catalog/ageron/handson-ml3.md)
 - [ahrdadan/playwright-lightpanda](catalog/ahrdadan/playwright-lightpanda.md)
+- [ai-openshell/openshell](catalog/ai-openshell/openshell.md)
 - [aiming-lab/AutoResearchClaw](catalog/aiming-lab/AutoResearchClaw.md)
 - [alexandrerodenas/Pixo](catalog/alexandrerodenas/Pixo.md)
 - [aliaihub/awesome-hermes-usecases](catalog/aliaihub/awesome-hermes-usecases.md)

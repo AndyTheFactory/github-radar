@@ -22,6 +22,7 @@
 - [Shubhamsaboo/awesome-llm-apps](../catalog/Shubhamsaboo/awesome-llm-apps.md)
 - [Vincentwei1021/anything2explainer](../catalog/Vincentwei1021/anything2explainer.md)
 - [ahrdadan/playwright-lightpanda](../catalog/ahrdadan/playwright-lightpanda.md)
+- [ai-openshell/openshell](../catalog/ai-openshell/openshell.md)
 - [aliaihub/awesome-hermes-usecases](../catalog/aliaihub/awesome-hermes-usecases.md)
 - [anthropics/knowledge-work-plugins](../catalog/anthropics/knowledge-work-plugins.md)
 - [astral-sh/ty](../catalog/astral-sh/ty.md)
