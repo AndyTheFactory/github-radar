@@ -1,6 +1,6 @@
 # Catalog
 
-**122 repositories archived.**
+**123 repositories archived.**
 
 Search the repository using GitHub Code Search or browse entries below.
 
@@ -69,6 +69,7 @@ Search the repository using GitHub Code Search or browse entries below.
 - [lightpanda-io/browser](catalog/lightpanda-io/browser.md)
 - [linexjlin/GPTs](catalog/linexjlin/GPTs.md)
 - [linny006/trending-claude-skills](catalog/linny006/trending-claude-skills.md)
+- [Mause/duckdb_engine](catalog/Mause/duckdb_engine.md)
 - [MemPalace/mempalace](catalog/MemPalace/mempalace.md)
 - [mergisi/awesome-openclaw-agents](catalog/mergisi/awesome-openclaw-agents.md)
 - [microsoft/agent-framework](catalog/microsoft/agent-framework.md)

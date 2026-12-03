@@ -2,6 +2,7 @@
 
 - [AdArya125/Primer-to-Machine-Learning](../catalog/AdArya125/Primer-to-Machine-Learning.md)
 - [Avaiga/taipy](../catalog/Avaiga/taipy.md)
+- [Mause/duckdb_engine](../catalog/Mause/duckdb_engine.md)
 - [TheAiSingularity/graphrag-local-ollama](../catalog/TheAiSingularity/graphrag-local-ollama.md)
 - [awesomedata/awesome-public-datasets](../catalog/awesomedata/awesome-public-datasets.md)
 - [duckdb/duckdb](../catalog/duckdb/duckdb.md)

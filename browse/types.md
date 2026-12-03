@@ -2,13 +2,13 @@
 
 # Browse by kind
 
-All 122 repositories, grouped by repository type.
+All 123 repositories, grouped by repository type.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (46) · [Apps & command-line tools](#apps--command-line-tools) (39) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (39) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
 
 ## Libraries & frameworks
 
-<sub>46 repositories · code you import</sub>
+<sub>47 repositories · code you import</sub>
 
 - **[abydos](https://github.com/chrislit/abydos)** <sub>chrislit</sub><br>
   Abydos is a Python NLP and information retrieval library focused on string metrics, phonetic algorithms, and fuzzy matching.<br>
@@ -46,6 +46,9 @@ All 122 repositories, grouped by repository type.
 - **[duckdb](https://github.com/duckdb/duckdb)** <sub>duckdb</sub><br>
   DuckDB is an in-process analytical SQL database management system written in C++, with clients for Python, R, Java, and Wasm.<br>
   <sub>`database-management` `data-transformation` `data-ingestion` · [catalog entry](../catalog/duckdb/duckdb.md)</sub>
+- **[duckdb\_engine](https://github.com/Mause/duckdb_engine)** <sub>Mause</sub><br>
+  A SQLAlchemy dialect/driver that lets SQLAlchemy-based Python code connect to and query DuckDB databases.<br>
+  <sub>`database-management` `api-integration` · [catalog entry](../catalog/Mause/duckdb_engine.md)</sub>
 - **[extruct](https://github.com/scrapinghub/extruct)** <sub>scrapinghub</sub><br>
   extruct is a Python library for extracting embedded metadata from HTML markup.<br>
   <sub>`data-ingestion` `data-transformation` · [catalog entry](../catalog/scrapinghub/extruct.md)</sub>

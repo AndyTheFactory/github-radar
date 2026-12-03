@@ -2,14 +2,17 @@
 
 # Data Engineering & Analytics
 
-4 repositories, grouped by what kind of thing they are.
+5 repositories, grouped by what kind of thing they are.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (3) · [Apps & command-line tools](#apps--command-line-tools) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (4) · [Apps & command-line tools](#apps--command-line-tools) (1)
 
 ## Libraries & frameworks
 
-<sub>3 repositories · code you import</sub>
+<sub>4 repositories · code you import</sub>
 
+- **[duckdb\_engine](https://github.com/Mause/duckdb_engine)** <sub>Mause</sub><br>
+  A SQLAlchemy dialect/driver that lets SQLAlchemy-based Python code connect to and query DuckDB databases.<br>
+  <sub>`database-management` `api-integration` · [catalog entry](../../catalog/Mause/duckdb_engine.md)</sub>
 - **[extruct](https://github.com/scrapinghub/extruct)** <sub>scrapinghub</sub><br>
   extruct is a Python library for extracting embedded metadata from HTML markup.<br>
   <sub>`data-ingestion` `data-transformation` · [catalog entry](../../catalog/scrapinghub/extruct.md)</sub>

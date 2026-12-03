@@ -1,5 +1,6 @@
 # Databases
 
+- [Mause/duckdb_engine](../catalog/Mause/duckdb_engine.md)
 - [MemPalace/mempalace](../catalog/MemPalace/mempalace.md)
 - [duckdb/duckdb](../catalog/duckdb/duckdb.md)
 - [huggingface/sentence-transformers](../catalog/huggingface/sentence-transformers.md)

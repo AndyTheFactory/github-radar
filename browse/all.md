@@ -2,7 +2,7 @@
 
 # A–Z directory
 
-All 122 repositories, sorted by repository name.
+All 123 repositories, sorted by repository name.
 
 **[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)**
 
@@ -48,6 +48,7 @@ All 122 repositories, sorted by repository name.
 - **[deer-flow](https://github.com/bytedance/deer-flow)** <sub>bytedance</sub> — DeerFlow is an open-source super agent harness that orchestrates sub-agents, memory, sandboxes, tools, and skills to handle research, coding,…
 - **[doc-to-lora](https://github.com/SakanaAI/doc-to-lora)** <sub>SakanaAI</sub> — Reference implementation of Doc-to-LoRA (D2L), a hypernetwork approach that internalizes document contexts into LLM weights via LoRA modules.
 - **[duckdb](https://github.com/duckdb/duckdb)** <sub>duckdb</sub> — DuckDB is an in-process analytical SQL database management system written in C++, with clients for Python, R, Java, and Wasm.
+- **[duckdb\_engine](https://github.com/Mause/duckdb_engine)** <sub>Mause</sub> — A SQLAlchemy dialect/driver that lets SQLAlchemy-based Python code connect to and query DuckDB databases.
 
 ## E
 
