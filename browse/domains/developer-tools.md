@@ -2,9 +2,9 @@
 
 # Developer Tools
 
-30 repositories, grouped by what kind of thing they are.
+32 repositories, grouped by what kind of thing they are.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (13) · [Apps & command-line tools](#apps--command-line-tools) (13) · [Curated lists & collections](#curated-lists--collections) (3) · [Guides & tutorials](#guides--tutorials) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (13) · [Apps & command-line tools](#apps--command-line-tools) (15) · [Curated lists & collections](#curated-lists--collections) (3) · [Guides & tutorials](#guides--tutorials) (1)
 
 ## Libraries & frameworks
 
@@ -52,7 +52,7 @@
 
 ## Apps & command-line tools
 
-<sub>13 repositories · things you run</sub>
+<sub>15 repositories · things you run</sub>
 
 - **[backpass](https://github.com/kunchenguid/backpass)** <sub>kunchenguid</sub><br>
   backpass is a CLI tool that improves AGENTS.md, CLAUDE.md, and project skills by analyzing local agent session transcripts and proposing…<br>
@@ -72,6 +72,9 @@
 - **[maestro](https://github.com/nachogl1/maestro)** <sub>nachogl1</sub><br>
   Maestro is a cross-platform desktop application for running 1-12 AI coding CLI sessions (such as Claude Code, Gemini CLI, or OpenAI Codex) in…<br>
   <sub>`agent-orchestration` `workflow-orchestration` `monitoring` · [catalog entry](../../catalog/nachogl1/maestro.md)</sub>
+- **[oh-my-pi](https://github.com/can1357/oh-my-pi)** <sub>can1357</sub><br>
+  A terminal-based coding agent (CLI/TUI) with built-in tools, LSP and DAP operations, and support for many LLM providers.<br>
+  <sub>`code-generation` `agent-orchestration` `api-integration` · [catalog entry](../../catalog/can1357/oh-my-pi.md)</sub>
 - **[openapi-diff](https://github.com/OpenAPITools/openapi-diff)** <sub>OpenAPITools</sub><br>
   Utility for comparing two OpenAPI specifications (3.x) and rendering the differences as HTML, Markdown, AsciiDoc, text, or JSON.<br>
   <sub>`api-integration` `static-analysis` `reporting` · [catalog entry](../../catalog/OpenAPITools/openapi-diff.md)</sub>
@@ -81,6 +84,9 @@
 - **[openserp](https://github.com/karust/openserp)** <sub>karust</sub><br>
   OpenSERP is a self-hosted Go application that provides a CLI and HTTP API for searching Google, Bing, Yandex, Baidu, DuckDuckGo and Ecosia…<br>
   <sub>`api-integration` `web-scraping` `search-retrieval` · [catalog entry](../../catalog/karust/openserp.md)</sub>
+- **[pi](https://github.com/earendil-works/pi)** <sub>earendil-works</sub><br>
+  Pi is a minimal, extensible agent harness with a unified LLM API, agent loop, TUI, and coding agent CLI.<br>
+  <sub>`agent-orchestration` `code-generation` `api-integration` · [catalog entry](../../catalog/earendil-works/pi.md)</sub>
 - **[TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** <sub>microsoft</sub><br>
   TokenEconomizer is a plugin for coding agents such as Claude Code, Codex, and GitHub Copilot CLI that reduces token cost by learning repository…<br>
   <sub>`automation` `monitoring` `code-generation` · [catalog entry](../../catalog/microsoft/TokenEconomizer.md)</sub>

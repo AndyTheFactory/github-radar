@@ -2,7 +2,7 @@
 
 # A–Z directory
 
-All 123 repositories, sorted by repository name.
+All 125 repositories, sorted by repository name.
 
 **[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)**
 
@@ -121,6 +121,7 @@ All 123 repositories, sorted by repository name.
 
 ## O
 
+- **[oh-my-pi](https://github.com/can1357/oh-my-pi)** <sub>can1357</sub> — A terminal-based coding agent (CLI/TUI) with built-in tools, LSP and DAP operations, and support for many LLM providers.
 - **[okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** <sub>okf-memory</sub> — A Go project providing Git-native persistent memory for AI coding agents, following the Google OKF v0.2 knowledge format.
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** <sub>cheaper-inference</sub> — OmniRoute is described as an MIT-licensed AI gateway that exposes one endpoint routing to many third-party LLM providers, with quota-aware…
 - **[openapi-diff](https://github.com/OpenAPITools/openapi-diff)** <sub>OpenAPITools</sub> — Utility for comparing two OpenAPI specifications (3.x) and rendering the differences as HTML, Markdown, AsciiDoc, text, or JSON.
@@ -136,6 +137,7 @@ All 123 repositories, sorted by repository name.
 - **[papers-we-love](https://github.com/papers-we-love/papers-we-love)** <sub>papers-we-love</sub> — A curated directory of computer science papers, linking to where they can be found online, to support reading and discussion.
 - **[photocraft](https://github.com/storytold/photocraft)** <sub>storytold</sub> — PhotoCraft is an open-source, clean-room reimplementation of Adobe Photoshop written in pure Rust.
 - **[PhotoGIMP](https://github.com/Diolinux/PhotoGIMP)** <sub>Diolinux</sub> — PhotoGIMP is a community-maintained patch for GIMP 3+ that reorganizes the tool layout, splash screen, canvas defaults, keyboard shortcuts, and…
+- **[pi](https://github.com/earendil-works/pi)** <sub>earendil-works</sub> — Pi is a minimal, extensible agent harness with a unified LLM API, agent loop, TUI, and coding agent CLI.
 - **[Pixo](https://github.com/alexandrerodenas/Pixo)** <sub>alexandrerodenas</sub> — Pixo is a browser-based web application that organizes local photos using TensorFlow.js models (MobileNet, COCO-SSD) for scene classification…
 - **[playwright-lightpanda](https://github.com/ahrdadan/playwright-lightpanda)** <sub>ahrdadan</sub> — Demonstrates using Lightpanda as a lightweight browser backend for a Playwright Python client over the Chrome DevTools Protocol.
 - **[ponytail](https://github.com/DietrichGebert/ponytail)** <sub>DietrichGebert</sub> — Ponytail is an agent skill/prompt package that guides AI coding agents to write minimal code, with review and audit slash commands.

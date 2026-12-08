@@ -2,9 +2,9 @@
 
 # Browse by kind
 
-All 123 repositories, grouped by repository type.
+All 125 repositories, grouped by repository type.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (39) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (41) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
 
 ## Libraries & frameworks
 
@@ -154,7 +154,7 @@ All 123 repositories, grouped by repository type.
 
 ## Apps & command-line tools
 
-<sub>39 repositories · things you run</sub>
+<sub>41 repositories · things you run</sub>
 
 - **[autoresearch](https://github.com/karpathy/autoresearch)** <sub>karpathy</sub><br>
   An autonomous research setup where an AI agent edits a single-GPU LLM training script, runs five-minute training experiments, and keeps or…<br>
@@ -207,6 +207,9 @@ All 123 repositories, grouped by repository type.
 - **[nocodb](https://github.com/nocodb/nocodb)** <sub>nocodb</sub><br>
   NocoDB is a self-hostable, spreadsheet-style interface that turns databases into online, no-code databases, positioned as an Airtable…<br>
   <sub>`database-management` `api-integration` `storage` · [catalog entry](../catalog/nocodb/nocodb.md)</sub>
+- **[oh-my-pi](https://github.com/can1357/oh-my-pi)** <sub>can1357</sub><br>
+  A terminal-based coding agent (CLI/TUI) with built-in tools, LSP and DAP operations, and support for many LLM providers.<br>
+  <sub>`code-generation` `agent-orchestration` `api-integration` · [catalog entry](../catalog/can1357/oh-my-pi.md)</sub>
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** <sub>cheaper-inference</sub><br>
   OmniRoute is described as an MIT-licensed AI gateway that exposes one endpoint routing to many third-party LLM providers, with quota-aware…<br>
   <sub>`api-integration` `inference-serving` `agent-orchestration` · [catalog entry](../catalog/cheaper-inference/OmniRoute.md)</sub>
@@ -234,6 +237,9 @@ All 123 repositories, grouped by repository type.
 - **[PhotoGIMP](https://github.com/Diolinux/PhotoGIMP)** <sub>Diolinux</sub><br>
   PhotoGIMP is a community-maintained patch for GIMP 3+ that reorganizes the tool layout, splash screen, canvas defaults, keyboard shortcuts, and…<br>
   <sub>`media-editing` · [catalog entry](../catalog/Diolinux/PhotoGIMP.md)</sub>
+- **[pi](https://github.com/earendil-works/pi)** <sub>earendil-works</sub><br>
+  Pi is a minimal, extensible agent harness with a unified LLM API, agent loop, TUI, and coding agent CLI.<br>
+  <sub>`agent-orchestration` `code-generation` `api-integration` · [catalog entry](../catalog/earendil-works/pi.md)</sub>
 - **[Pixo](https://github.com/alexandrerodenas/Pixo)** <sub>alexandrerodenas</sub><br>
   Pixo is a browser-based web application that organizes local photos using TensorFlow.js models (MobileNet, COCO-SSD) for scene classification…<br>
   <sub>`image-classification` `object-detection` `indexing` · [catalog entry](../catalog/alexandrerodenas/Pixo.md)</sub>

@@ -1,6 +1,6 @@
 # Catalog
 
-**123 repositories archived.**
+**125 repositories archived.**
 
 Search the repository using GitHub Code Search or browse entries below.
 
@@ -24,6 +24,7 @@ Search the repository using GitHub Code Search or browse entries below.
 - [browser-use/browser-harness](catalog/browser-use/browser-harness.md)
 - [bytedance/deer-flow](catalog/bytedance/deer-flow.md)
 - [CamouChat-Team/camouchat-whatsapp](catalog/CamouChat-Team/camouchat-whatsapp.md)
+- [can1357/oh-my-pi](catalog/can1357/oh-my-pi.md)
 - [cheaper-inference/OmniRoute](catalog/cheaper-inference/OmniRoute.md)
 - [chrislit/abydos](catalog/chrislit/abydos.md)
 - [cimeister/cs230](catalog/cimeister/cs230.md)
@@ -36,6 +37,7 @@ Search the repository using GitHub Code Search or browse entries below.
 - [DopplerHQ/awesome-interview-questions](catalog/DopplerHQ/awesome-interview-questions.md)
 - [duckdb/duckdb](catalog/duckdb/duckdb.md)
 - [DUTANGx/TF2-albert-NER](catalog/DUTANGx/TF2-albert-NER.md)
+- [earendil-works/pi](catalog/earendil-works/pi.md)
 - [flairNLP/flair](catalog/flairNLP/flair.md)
 - [FujiwaraChoki/MoneyPrinterV2](catalog/FujiwaraChoki/MoneyPrinterV2.md)
 - [gargpratyush/jev-router](catalog/gargpratyush/jev-router.md)
