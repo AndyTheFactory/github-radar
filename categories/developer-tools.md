@@ -27,6 +27,7 @@
 - [anthropics/knowledge-work-plugins](../catalog/anthropics/knowledge-work-plugins.md)
 - [astral-sh/ty](../catalog/astral-sh/ty.md)
 - [astral-sh/uv](../catalog/astral-sh/uv.md)
+- [boldsoftware/shoulder](../catalog/boldsoftware/shoulder.md)
 - [brandynfisher/ToolReplay](../catalog/brandynfisher/ToolReplay.md)
 - [browser-use/browser-harness](../catalog/browser-use/browser-harness.md)
 - [bytedance/deer-flow](../catalog/bytedance/deer-flow.md)

@@ -1,6 +1,6 @@
 # Catalog
 
-**125 repositories archived.**
+**126 repositories archived.**
 
 Search the repository using GitHub Code Search or browse entries below.
 
@@ -18,6 +18,7 @@ Search the repository using GitHub Code Search or browse entries below.
 - [astral-sh/uv](catalog/astral-sh/uv.md)
 - [Avaiga/taipy](catalog/Avaiga/taipy.md)
 - [awesomedata/awesome-public-datasets](catalog/awesomedata/awesome-public-datasets.md)
+- [boldsoftware/shoulder](catalog/boldsoftware/shoulder.md)
 - [Brainwires/jevwire](catalog/Brainwires/jevwire.md)
 - [brandynfisher/ToolReplay](catalog/brandynfisher/ToolReplay.md)
 - [brightmart/text_classification](catalog/brightmart/text_classification.md)

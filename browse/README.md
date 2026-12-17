@@ -2,14 +2,14 @@
 
 Repositories starred by [@AndyTheFactory](https://github.com/AndyTheFactory), sorted by subject. Rebuilt automatically after every sync.
 
-**125 repositories** · 13 subjects · all summarised
+**126 repositories** · 13 subjects · all summarised
 
 ## Browse by subject
 
 | Subject | Repositories |
 |:--|--:|
 | [AI & Machine Learning](domains/ai-ml.md) | 54 |
-| [Developer Tools](domains/developer-tools.md) | 32 |
+| [Developer Tools](domains/developer-tools.md) | 33 |
 | [Security & Privacy](domains/security.md) | 9 |
 | [Research, Education & Reference](domains/research-learning.md) | 6 |
 | [Data Engineering & Analytics](domains/data-engineering.md) | 5 |

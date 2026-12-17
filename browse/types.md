@@ -2,9 +2,9 @@
 
 # Browse by kind
 
-All 125 repositories, grouped by repository type.
+All 126 repositories, grouped by repository type.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (41) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (42) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
 
 ## Libraries & frameworks
 
@@ -154,7 +154,7 @@ All 125 repositories, grouped by repository type.
 
 ## Apps & command-line tools
 
-<sub>41 repositories · things you run</sub>
+<sub>42 repositories · things you run</sub>
 
 - **[autoresearch](https://github.com/karpathy/autoresearch)** <sub>karpathy</sub><br>
   An autonomous research setup where an AI agent edits a single-GPU LLM training script, runs five-minute training experiments, and keeps or…<br>
@@ -249,6 +249,9 @@ All 125 repositories, grouped by repository type.
 - **[rustdesk](https://github.com/rustdesk/rustdesk)** <sub>rustdesk</sub><br>
   RustDesk is an open-source remote desktop application written in Rust, designed for self-hosting as an alternative to TeamViewer.<br>
   <sub>`api-integration` `authentication` `collaboration` · [catalog entry](../catalog/rustdesk/rustdesk.md)</sub>
+- **[shoulder](https://github.com/boldsoftware/shoulder)** <sub>boldsoftware</sub><br>
+  Shoulder is a Go command-line tool that shares a terminal session or browser tabs so an agent can observe them and interact over a curl-…<br>
+  <sub>`collaboration` `automation` `api-integration` · [catalog entry](../catalog/boldsoftware/shoulder.md)</sub>
 - **[SkillSpector](https://github.com/NVIDIA/SkillSpector)** <sub>NVIDIA</sub><br>
   SkillSpector is a security scanner that analyzes AI agent skills for vulnerabilities, prompt injection, data exfiltration, and supply-chain…<br>
   <sub>`static-analysis` `vulnerability-scanning` `reporting` · [catalog entry](../catalog/NVIDIA/SkillSpector.md)</sub>

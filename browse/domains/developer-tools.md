@@ -2,9 +2,9 @@
 
 # Developer Tools
 
-32 repositories, grouped by what kind of thing they are.
+33 repositories, grouped by what kind of thing they are.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (13) · [Apps & command-line tools](#apps--command-line-tools) (15) · [Curated lists & collections](#curated-lists--collections) (3) · [Guides & tutorials](#guides--tutorials) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (13) · [Apps & command-line tools](#apps--command-line-tools) (16) · [Curated lists & collections](#curated-lists--collections) (3) · [Guides & tutorials](#guides--tutorials) (1)
 
 ## Libraries & frameworks
 
@@ -52,7 +52,7 @@
 
 ## Apps & command-line tools
 
-<sub>15 repositories · things you run</sub>
+<sub>16 repositories · things you run</sub>
 
 - **[backpass](https://github.com/kunchenguid/backpass)** <sub>kunchenguid</sub><br>
   backpass is a CLI tool that improves AGENTS.md, CLAUDE.md, and project skills by analyzing local agent session transcripts and proposing…<br>
@@ -87,6 +87,9 @@
 - **[pi](https://github.com/earendil-works/pi)** <sub>earendil-works</sub><br>
   Pi is a minimal, extensible agent harness with a unified LLM API, agent loop, TUI, and coding agent CLI.<br>
   <sub>`agent-orchestration` `code-generation` `api-integration` · [catalog entry](../../catalog/earendil-works/pi.md)</sub>
+- **[shoulder](https://github.com/boldsoftware/shoulder)** <sub>boldsoftware</sub><br>
+  Shoulder is a Go command-line tool that shares a terminal session or browser tabs so an agent can observe them and interact over a curl-…<br>
+  <sub>`collaboration` `automation` `api-integration` · [catalog entry](../../catalog/boldsoftware/shoulder.md)</sub>
 - **[TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** <sub>microsoft</sub><br>
   TokenEconomizer is a plugin for coding agents such as Claude Code, Codex, and GitHub Copilot CLI that reduces token cost by learning repository…<br>
   <sub>`automation` `monitoring` `code-generation` · [catalog entry](../../catalog/microsoft/TokenEconomizer.md)</sub>

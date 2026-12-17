@@ -10,6 +10,7 @@
 - [aiming-lab/AutoResearchClaw](../catalog/aiming-lab/AutoResearchClaw.md)
 - [alexandrerodenas/Pixo](../catalog/alexandrerodenas/Pixo.md)
 - [anthropics/knowledge-work-plugins](../catalog/anthropics/knowledge-work-plugins.md)
+- [boldsoftware/shoulder](../catalog/boldsoftware/shoulder.md)
 - [datalab-to/surya](../catalog/datalab-to/surya.md)
 - [debpalash/VoiceStudio](../catalog/debpalash/VoiceStudio.md)
 - [its-maestro-baby/maestro](../catalog/its-maestro-baby/maestro.md)
