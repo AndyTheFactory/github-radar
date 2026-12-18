@@ -2,7 +2,7 @@
 
 # A–Z directory
 
-All 126 repositories, sorted by repository name.
+All 127 repositories, sorted by repository name.
 
 **[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)**
 
@@ -39,6 +39,7 @@ All 126 repositories, sorted by repository name.
 - **[Chisle](https://github.com/JayPokale/Chisle)** <sub>JayPokale</sub> — Chisle is a Claude Code plugin and multi-agent ruleset that aims to reduce token usage by enforcing terse prose, YAGNI-first code, and a…
 - **[claude-router](https://github.com/serhiileniv/claude-router)** <sub>serhiileniv</sub> — A self-hosted local proxy that routes Anthropic-compatible API requests to Claude Haiku, Sonnet, or Opus based on request complexity, configured…
 - **[CloakBrowser](https://github.com/CloakHQ/CloakBrowser)** <sub>CloakHQ</sub> — A Chromium-based browser automation library offered as a drop-in replacement for Playwright and Puppeteer in Python and JavaScript.
+- **[coldshelf](https://github.com/CAOShurong/coldshelf)** <sub>CAOShurong</sub> — ColdShelf is a Go application that catalogs external drives' file names, paths, sizes, and timestamps in a local SQLite database so they stay…
 - **[context-mode](https://github.com/mksglu/context-mode)** <sub>mksglu</sub> — Context Mode is an MCP server that sandboxes tool output to reduce AI coding agent context usage and persists session data in SQLite with…
 - **[cs230](https://github.com/cimeister/cs230)** <sub>cimeister</sub> — Experimental Python deep-learning code for generating wine-review descriptions using a Keras LSTM conditioned on wine variety and rating.
 

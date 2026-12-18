@@ -2,9 +2,9 @@
 
 # Browse by kind
 
-All 126 repositories, grouped by repository type.
+All 127 repositories, grouped by repository type.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (42) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (43) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
 
 ## Libraries & frameworks
 
@@ -154,7 +154,7 @@ All 126 repositories, grouped by repository type.
 
 ## Apps & command-line tools
 
-<sub>42 repositories · things you run</sub>
+<sub>43 repositories · things you run</sub>
 
 - **[autoresearch](https://github.com/karpathy/autoresearch)** <sub>karpathy</sub><br>
   An autonomous research setup where an AI agent edits a single-GPU LLM training script, runs five-minute training experiments, and keeps or…<br>
@@ -174,6 +174,9 @@ All 126 repositories, grouped by repository type.
 - **[Chisle](https://github.com/JayPokale/Chisle)** <sub>JayPokale</sub><br>
   Chisle is a Claude Code plugin and multi-agent ruleset that aims to reduce token usage by enforcing terse prose, YAGNI-first code, and a…<br>
   <sub>`code-generation` `automation` · [catalog entry](../catalog/JayPokale/Chisle.md)</sub>
+- **[coldshelf](https://github.com/CAOShurong/coldshelf)** <sub>CAOShurong</sub><br>
+  ColdShelf is a Go application that catalogs external drives' file names, paths, sizes, and timestamps in a local SQLite database so they stay…<br>
+  <sub>`indexing` `search-retrieval` `data-ingestion` · [catalog entry](../catalog/CAOShurong/coldshelf.md)</sub>
 - **[deer-flow](https://github.com/bytedance/deer-flow)** <sub>bytedance</sub><br>
   DeerFlow is an open-source super agent harness that orchestrates sub-agents, memory, sandboxes, tools, and skills to handle research, coding,…<br>
   <sub>`agent-orchestration` `web-scraping` `search-retrieval` · [catalog entry](../catalog/bytedance/deer-flow.md)</sub>

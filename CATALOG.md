@@ -1,6 +1,6 @@
 # Catalog
 
-**126 repositories archived.**
+**127 repositories archived.**
 
 Search the repository using GitHub Code Search or browse entries below.
 
@@ -26,6 +26,7 @@ Search the repository using GitHub Code Search or browse entries below.
 - [bytedance/deer-flow](catalog/bytedance/deer-flow.md)
 - [CamouChat-Team/camouchat-whatsapp](catalog/CamouChat-Team/camouchat-whatsapp.md)
 - [can1357/oh-my-pi](catalog/can1357/oh-my-pi.md)
+- [CAOShurong/coldshelf](catalog/CAOShurong/coldshelf.md)
 - [cheaper-inference/OmniRoute](catalog/cheaper-inference/OmniRoute.md)
 - [chrislit/abydos](catalog/chrislit/abydos.md)
 - [cimeister/cs230](catalog/cimeister/cs230.md)
