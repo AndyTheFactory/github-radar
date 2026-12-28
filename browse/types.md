@@ -2,9 +2,9 @@
 
 # Browse by kind
 
-All 127 repositories, grouped by repository type.
+All 128 repositories, grouped by repository type.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (43) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (43) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (2)
 
 ## Libraries & frameworks
 
@@ -411,10 +411,13 @@ All 127 repositories, grouped by repository type.
 
 ## Other projects
 
-<sub>1 repositories · other or not yet classified</sub>
+<sub>2 repositories · other or not yet classified</sub>
 
 - **[knoxmap](https://github.com/spytheeuclidean-a11y/knoxmap)** <sub>spytheeuclidean-a11y</sub><br>
   KnoxMap is a Python tool that builds playable Project Zomboid Build 42 maps from real-world locations using OpenStreetMap data.<br>
   <sub>`game-development` `data-ingestion` `data-transformation` · [catalog entry](../catalog/spytheeuclidean-a11y/knoxmap.md)</sub>
+- **[NextGen-NPC](https://github.com/desmondwang013/NextGen-NPC)** <sub>desmondwang013</sub><br>
+  LLM-driven NPC framework for Project Zomboid Build 42.<br>
+  <sub>*Awaiting enrichment* · [catalog entry](../catalog/desmondwang013/NextGen-NPC.md)</sub>
 
 <sub>[↑ Back to top](#browse-by-kind) · [All subjects](README.md)</sub>

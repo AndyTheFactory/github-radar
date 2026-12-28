@@ -2,7 +2,7 @@
 
 # A–Z directory
 
-All 127 repositories, sorted by repository name.
+All 128 repositories, sorted by repository name.
 
 **[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)**
 
@@ -117,6 +117,7 @@ All 127 repositories, sorted by repository name.
 - **[nano-graphrag](https://github.com/gusye1234/nano-graphrag)** <sub>gusye1234</sub> — nano-graphrag is a small, asynchronous, fully typed Python implementation of GraphRAG, described as about 1100 lines of code excluding tests and…
 - **[netherearth-disassembly](https://github.com/santiontanon/netherearth-disassembly)** <sub>santiontanon</sub> — Provides an annotated disassembly of the 1986 Nether Earth ZX Spectrum game, including source files, graphic data, and an HTML-rendered version.
 - **[new-term-radar](https://github.com/zhuyansen/new-term-radar)** <sub>zhuyansen</sub> — A Python tool that produces a daily report of emerging AI-related names (models, products, tools, repos) by monitoring X accounts, Hugging Face…
+- **[NextGen-NPC](https://github.com/desmondwang013/NextGen-NPC)** <sub>desmondwang013</sub> — LLM-driven NPC framework for Project Zomboid Build 42.
 - **[nlp-architect](https://github.com/IntelLabs/nlp-architect)** <sub>IntelLabs</sub> — NLP Architect is a Python library for exploring deep learning topologies and optimization techniques for Natural Language Processing and…
 - **[nocodb](https://github.com/nocodb/nocodb)** <sub>nocodb</sub> — NocoDB is a self-hostable, spreadsheet-style interface that turns databases into online, no-code databases, positioned as an Airtable…
 

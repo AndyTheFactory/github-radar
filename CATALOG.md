@@ -1,6 +1,6 @@
 # Catalog
 
-**127 repositories archived.**
+**128 repositories archived.**
 
 Search the repository using GitHub Code Search or browse entries below.
 
@@ -34,6 +34,7 @@ Search the repository using GitHub Code Search or browse entries below.
 - [cloudflare/security-audit-skill](catalog/cloudflare/security-audit-skill.md)
 - [datalab-to/surya](catalog/datalab-to/surya.md)
 - [debpalash/VoiceStudio](catalog/debpalash/VoiceStudio.md)
+- [desmondwang013/NextGen-NPC](catalog/desmondwang013/NextGen-NPC.md)
 - [DietrichGebert/ponytail](catalog/DietrichGebert/ponytail.md)
 - [Diolinux/PhotoGIMP](catalog/Diolinux/PhotoGIMP.md)
 - [DopplerHQ/awesome-interview-questions](catalog/DopplerHQ/awesome-interview-questions.md)
