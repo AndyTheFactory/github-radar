@@ -4,7 +4,7 @@
 
 All 128 repositories, grouped by repository type.
 
-**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (43) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (2)
+**Jump to** [Libraries & frameworks](#libraries--frameworks) (47) · [Apps & command-line tools](#apps--command-line-tools) (44) · [Curated lists & collections](#curated-lists--collections) (20) · [Guides & tutorials](#guides--tutorials) (9) · [Research code](#research-code) (7) · [Other projects](#other-projects) (1)
 
 ## Libraries & frameworks
 
@@ -154,7 +154,7 @@ All 128 repositories, grouped by repository type.
 
 ## Apps & command-line tools
 
-<sub>43 repositories · things you run</sub>
+<sub>44 repositories · things you run</sub>
 
 - **[autoresearch](https://github.com/karpathy/autoresearch)** <sub>karpathy</sub><br>
   An autonomous research setup where an AI agent edits a single-GPU LLM training script, runs five-minute training experiments, and keeps or…<br>
@@ -207,6 +207,9 @@ All 128 repositories, grouped by repository type.
 - **[new-term-radar](https://github.com/zhuyansen/new-term-radar)** <sub>zhuyansen</sub><br>
   A Python tool that produces a daily report of emerging AI-related names (models, products, tools, repos) by monitoring X accounts, Hugging Face…<br>
   <sub>`data-ingestion` `monitoring` `search-retrieval` · [catalog entry](../catalog/zhuyansen/new-term-radar.md)</sub>
+- **[NextGen-NPC](https://github.com/desmondwang013/NextGen-NPC)** <sub>desmondwang013</sub><br>
+  A Project Zomboid Build 42 mod framework in which a language model produces structured plans that a Java in-game brain validates, executes, and…<br>
+  <sub>`agent-orchestration` `api-integration` `speech-recognition` · [catalog entry](../catalog/desmondwang013/NextGen-NPC.md)</sub>
 - **[nocodb](https://github.com/nocodb/nocodb)** <sub>nocodb</sub><br>
   NocoDB is a self-hostable, spreadsheet-style interface that turns databases into online, no-code databases, positioned as an Airtable…<br>
   <sub>`database-management` `api-integration` `storage` · [catalog entry](../catalog/nocodb/nocodb.md)</sub>
@@ -411,13 +414,10 @@ All 128 repositories, grouped by repository type.
 
 ## Other projects
 
-<sub>2 repositories · other or not yet classified</sub>
+<sub>1 repositories · other or not yet classified</sub>
 
 - **[knoxmap](https://github.com/spytheeuclidean-a11y/knoxmap)** <sub>spytheeuclidean-a11y</sub><br>
   KnoxMap is a Python tool that builds playable Project Zomboid Build 42 maps from real-world locations using OpenStreetMap data.<br>
   <sub>`game-development` `data-ingestion` `data-transformation` · [catalog entry](../catalog/spytheeuclidean-a11y/knoxmap.md)</sub>
-- **[NextGen-NPC](https://github.com/desmondwang013/NextGen-NPC)** <sub>desmondwang013</sub><br>
-  LLM-driven NPC framework for Project Zomboid Build 42.<br>
-  <sub>*Awaiting enrichment* · [catalog entry](../catalog/desmondwang013/NextGen-NPC.md)</sub>
 
 <sub>[↑ Back to top](#browse-by-kind) · [All subjects](README.md)</sub>

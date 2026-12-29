@@ -34,6 +34,7 @@
 - [cloudflare/security-audit-skill](../catalog/cloudflare/security-audit-skill.md)
 - [datalab-to/surya](../catalog/datalab-to/surya.md)
 - [debpalash/VoiceStudio](../catalog/debpalash/VoiceStudio.md)
+- [desmondwang013/NextGen-NPC](../catalog/desmondwang013/NextGen-NPC.md)
 - [earendil-works/pi](../catalog/earendil-works/pi.md)
 - [flairNLP/flair](../catalog/flairNLP/flair.md)
 - [gargpratyush/jev-router](../catalog/gargpratyush/jev-router.md)

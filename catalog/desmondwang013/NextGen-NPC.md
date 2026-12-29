@@ -58,3 +58,64 @@ LLM-driven NPC framework for Project Zomboid Build 42. A language model plans in
 ## Personal notes
 
 <!-- Optional. Manual notes are never overwritten by sync. -->
+
+
+<!-- github-radar:enrichment:start -->
+
+## AI-generated catalog summary
+
+A Project Zomboid Build 42 mod framework in which a language model produces structured plans that a Java in-game brain validates, executes, and stores in memory, driving an IsoPlayer-based companion. It includes Lua jobs and UI and supports several OpenAI-compatible model services.
+
+### Classification
+
+```json
+{
+  "enrichment": {
+    "version": 1,
+    "model": "claude-haiku-5.5",
+    "source_sha256": "4e656bf3bbfc649a7d58f09bf0806f82beadd0f68e515f93e16f46e4083dd95b"
+  },
+  "primary_domain": "applications",
+  "secondary_domains": [
+    "ai-ml",
+    "miscellanea"
+  ],
+  "repository_type": "application",
+  "capabilities": [
+    "agent-orchestration",
+    "api-integration",
+    "speech-recognition",
+    "workflow-orchestration"
+  ],
+  "technologies": [
+    "Java",
+    "Lua",
+    "Project Zomboid",
+    "ZombieBuddy",
+    "OpenAI-compatible API",
+    "Python",
+    "PowerShell"
+  ],
+  "summary": "A Project Zomboid Build 42 mod framework in which a language model produces structured plans that a Java in-game brain validates, executes, and stores in memory, driving an IsoPlayer-based companion. It includes Lua jobs and UI and supports several OpenAI-compatible model services.",
+  "use_cases": [
+    "Playing Project Zomboid with LLM-driven companion NPCs",
+    "Configuring alternative OpenAI-compatible model providers for in-game NPCs",
+    "Building the mod jar and installing it into the game's mods folder"
+  ],
+  "limitations": [
+    "Build requires Windows, JDK 25, and ZombieBuddy",
+    "Only OpenRouter, Google, OpenAI, DeepSeek, and Anthropic endpoints are documented; other services are untested",
+    "Voice via model is unavailable for some providers without a separate speech endpoint"
+  ],
+  "suggested_terms": [
+    "Project Zomboid LLM NPC",
+    "Project Zomboid mod",
+    "ZombieBuddy",
+    "IsoPlayer companion",
+    "LLM game agent"
+  ],
+  "confidence": "high"
+}
+```
+
+<!-- github-radar:enrichment:end -->

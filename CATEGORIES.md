@@ -2,15 +2,15 @@
 
 Generated from Copilot-enriched catalog entries.
 
-- [Ai Ml](categories/ai-ml.md) (82)
-- [Applications](categories/applications.md) (17)
+- [Ai Ml](categories/ai-ml.md) (83)
+- [Applications](categories/applications.md) (18)
 - [Creative](categories/creative.md) (1)
 - [Data Engineering](categories/data-engineering.md) (16)
 - [Databases](categories/databases.md) (8)
 - [Developer Tools](categories/developer-tools.md) (75)
 - [Games](categories/games.md) (4)
 - [Infrastructure](categories/infrastructure.md) (12)
-- [Miscellanea](categories/miscellanea.md) (4)
+- [Miscellanea](categories/miscellanea.md) (5)
 - [Productivity](categories/productivity.md) (29)
 - [Research Learning](categories/research-learning.md) (37)
 - [Scientific Computing](categories/scientific-computing.md) (4)

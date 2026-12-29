@@ -6,6 +6,7 @@
 - [OpenAPITools/openapi-diff](../catalog/OpenAPITools/openapi-diff.md)
 - [ahrdadan/playwright-lightpanda](../catalog/ahrdadan/playwright-lightpanda.md)
 - [astral-sh/ty](../catalog/astral-sh/ty.md)
+- [desmondwang013/NextGen-NPC](../catalog/desmondwang013/NextGen-NPC.md)
 - [goose3/goose3](../catalog/goose3/goose3.md)
 - [nocodb/nocodb](../catalog/nocodb/nocodb.md)
 - [remotion-dev/remotion](../catalog/remotion-dev/remotion.md)
